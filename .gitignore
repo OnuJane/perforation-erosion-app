@@ -1,0 +1,22 @@
+# Data, models and outputs are not tracked
+*.csv
+*.xlsx
+*.xls
+*.txt
+!requirements.txt
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.parquet
+*.zip
+*.png
+*.jpg
+*.pdf
+data/
+models/
+figures/
+outputs/
+.ipynb_checkpoints/
+__pycache__/
+.env
